@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "comments": [
+    {"id":"demo-1","text":"Can I export the report as CSV?","source_url":"https://example.com/posts/synthetic-demo","created_at":"2026-11-01"},
+    {"id":"demo-1","text":"Can I export the report as CSV?","source_url":"https://example.com/posts/synthetic-demo","created_at":"2026-11-01"},
+    {"id":"demo-2","text":"A short setup tutorial would help me get started.","source_url":"https://example.com/posts/synthetic-demo","created_at":"2026-11-02"},
+    {"text":"The examples are clear, but I need an explanation of pagination costs."}
+  ]
+}

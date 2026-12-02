@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "socialmediascraper-comment-evidence",
+  "version": "1.0.0",
+  "description": "Free local analysis of user-provided public-comment exports with evidence IDs, source links, duplicate counts and explicit sampling limits. No API or account required.",
+  "author": {
+    "name": "PixelForge LLC",
+    "email": "rhua4070@gmail.com",
+    "url": "https://socialmediascraper.org/"
+  },
+  "homepage": "https://socialmediascraper.org/",
+  "repository": "https://github.com/aistudio12/socialmediascraper-comment-evidence",
+  "license": "MIT",
+  "keywords": [
+    "comments",
+    "research",
+    "evidence",
+    "feedback",
+    "offline"
+  ]
+}
